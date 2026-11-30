@@ -131,3 +131,20 @@ Potential future improvements include secure authentication, a shared backend an
 - **Methodology:** Agile Scrum
 
 Built as an academic team project to demonstrate the journey from user needs and backlog refinement to an interactive prototype and sprint validation.
+## Website Preview
+
+### Light Mode
+![Homepage Light Mode](homepage-light.png)
+
+### Dark Mode
+![Homepage Dark Mode](homepage-dark.png)
+
+### Student Dashboard
+![Student Dashboard](student-dashboard.png)
+
+### Recruiter Dashboard
+![Recruiter Dashboard](recruiter-dashboard.png)
+
+---
+
+**Explore the live prototype:** [FindMyStage](https://findmystage-esen.netlify.app)
